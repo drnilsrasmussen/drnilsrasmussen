@@ -5,13 +5,8 @@
 </p>
 
 <p align="left">
-ㅤ۫　 ⠀𓈒⠀　　⑅　 ⠀𓈒⠀ㅤ۫
-<br>
-<font color="#2843b9">(๑ &gt; ᴗ &lt; ๑)°ᡣ𐭩 !!</font> <font color="#405bd3">nils</font>
-<br>
-ㅤ۫　 ⠀𓈒⠀　　⑅　 ⠀𓈒⠀ㅤ۫
+  <img src="./Text gradient.svg" alt="nils" width="300">
 </p>
-
 <p align="right">
 <font color="#5a79ff">♡⸝　prn / prn , gender</font>
 <br>
