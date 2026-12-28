@@ -5,16 +5,23 @@
       <stop offset="50%" stop-color="#9DC0C3"/>
       <stop offset="100%" stop-color="#18263D"/>
     </linearGradient>
+
     <clipPath id="reveal">
       <rect x="0" y="0" width="0" height="65">
-        <animate attributeName="width"
-          from="0" to="760"
-          dur="5s" fill="freeze"/>
+        <animate
+          attributeName="width"
+          from="0"
+          to="760"
+          dur="5s"
+          fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
 
-  <text x="5" y="43"
+  <text
+    x="380"
+    y="43"
+    text-anchor="middle"
     font-family="Georgia, serif"
     font-size="25"
     fill="url(#g)"
