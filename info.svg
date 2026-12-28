@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0DDC5"/>
+      <stop offset="25%" stop-color="#C2CDBF"/>
+      <stop offset="50%" stop-color="#9DC0C3"/>
+      <stop offset="75%" stop-color="#536F8C"/>
+      <stop offset="100%" stop-color="#18263D"/>
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#g)" font-family="sans-serif" font-size="23" text-anchor="end">
+    <text x="980" y="40">𖠌⸝　he / him , introject</text>
+    <text x="980" y="85">⠀―⠀　　</text>
+    <text x="980" y="130">iwc at all times</text>
+    <text x="980" y="175">i have trembling issues</text>
+    <text x="980" y="220">and it might affect my texting</text>
+    <text x="980" y="250">⠀⠀　⠀⚙︎⠀　　　₊　　˙　  ‿</text>
+  </g>
+</svg>
