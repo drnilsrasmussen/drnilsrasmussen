@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://files.catbox.moe/u5oi3d.png" width="100%" />
 </p>
-<p align="center">
+<p align="right">
   <img src="./animatedtext.svg" alt="whats the point of it? god fucking hates me">
 </p>
 <p align="center">
