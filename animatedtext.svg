@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="65" viewBox="0 0 760 65">
+  <defs>
+    <linearGradient id="g">
+      <stop offset="0%" stop-color="#536F8C"/>
+      <stop offset="50%" stop-color="#9DC0C3"/>
+      <stop offset="100%" stop-color="#18263D"/>
+    </linearGradient>
+    <clipPath id="reveal">
+      <rect x="0" y="0" width="0" height="65">
+        <animate attributeName="width"
+          from="0" to="760"
+          dur="5s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <text x="5" y="43"
+    font-family="Georgia, serif"
+    font-size="25"
+    fill="url(#g)"
+    clip-path="url(#reveal)">whats the point of it? god fucking hates me</text>
+</svg>
