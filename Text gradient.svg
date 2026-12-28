@@ -1,20 +1,17 @@
-
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="600" height="120"
-     viewBox="0 0 600 120">
+<svg width="600" height="150" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#80C9C8"/>
-      <stop offset="50%" stop-color="#F0EED2"/>
-      <stop offset="100%" stop-color="#101629"/>
+      <stop offset="0%" stop-color="#E0DDC5"/>
+      <stop offset="25%" stop-color="#C2CDBF"/>
+      <stop offset="50%" stop-color="#9DC0C3"/>
+      <stop offset="75%" stop-color="#536F8C"/>
+      <stop offset="100%" stop-color="#18263D"/>
     </linearGradient>
   </defs>
 
-  <text x="300" y="70"
-        text-anchor="middle"
-        font-family="Georgia, serif"
-        font-size="36"
+  <text x="50%" y="55%" text-anchor="middle"
+        font-size="48" font-weight="bold"
         fill="url(#gradient)">
-    nils ,, 17 ,, introject
+    nils
   </text>
 </svg>
